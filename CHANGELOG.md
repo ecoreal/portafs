@@ -6,7 +6,7 @@ All notable changes to portafs are documented in this file. The format follows
 
 ## [Unreleased]
 
-Nothing yet.
+- **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture; the install commands work straight from Git until the first registry release.
 
 ## [0.1.0] — 2026-12-21
 

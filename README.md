@@ -39,6 +39,8 @@ windows-reserved (1) — Windows reserves device names (CON, PRN, AUX, NUL, COM1
 summary: 3 violation(s) across 2 rule(s) in 3 path(s)
 ```
 
+<img src="docs/demo.gif" alt="Terminal recording: portafs check flags a Readme.md/readme.md case collision, Windows-reserved names and a trailing space in a directory tree" width="100%">
+
 ## Install
 
 portafs is **not on npm yet** — the package and the public repository ship with the first release. Until then, run it from a source checkout:
